@@ -9,7 +9,7 @@ This project replicates the look and feel of Spotify’s official web player, fo
 
 You can check out the deployed version of this project here:
 
-🔗 **Deployed Link:** *(Add your GitHub Pages / Netlify link here)*  
+🔗 **Deployed Link:** *(https://aspirant-22.github.io/Spotify-Clone/)*  
 
 ---
 
