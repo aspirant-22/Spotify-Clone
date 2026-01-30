@@ -97,6 +97,7 @@ spotify-clone/
 │   ├── yjhd.jpg
 │   └── ...
 └── README.md         # Project documentation
+```
 ## 📌 How to Run Locally
 
 Follow these steps to run this project on your computer:
@@ -109,3 +110,55 @@ Run the following command in your terminal:
 
 ```bash
 git clone https://github.com/your-username/spotify-clone.git
+```
+### 2️⃣ Open the Folder
+
+```bash
+cd spotify-clone
+```
+### 3️⃣ Run the project
+
+Simply open index.html in your browser:
+
+```bash
+start index.html
+```
+## 🔮 Future Improvements
+
+Some enhancements that can be added later:
+
+- Add JavaScript functionality for music playback  
+- Make the duration slider dynamic  
+- Add real playlists using Spotify API  
+- Improve responsiveness for mobile screens  
+- Add login and user profile UI  
+
+---
+
+## 🤝 Contributing
+
+Contributions are always welcome!
+
+If you'd like to improve this project:
+
+1. Fork the repository  
+2. Create a new branch  
+3. Commit your changes  
+4. Open a Pull Request  
+
+---
+
+## 📜 License
+
+This project is made for **educational purposes only**.  
+Spotify is a registered trademark, and this clone is not intended for commercial use.
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Garima Mittal**
+
+- GitHub: [aspirant-22](https://github.com/aspirant-22)
+
+---
